@@ -463,6 +463,6 @@ showDetail(selectedPath);
 """
 
 html = html.replace("__PAYLOAD__", json.dumps(payload, ensure_ascii=False).replace("<", "\\u003c"))
-out = ROOT / "output" / "comparison.html"
+out = ROOT / "index.html"
 out.write_text(html, encoding="utf-8")
 print(out, out.stat().st_size)
