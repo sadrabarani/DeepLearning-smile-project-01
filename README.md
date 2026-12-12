@@ -2,7 +2,7 @@
 
 A PyTorch smile detector trained on [GENKI-4K](https://inc.ucsd.edu/mplab/398/) (4,000 face images, with yaw, pitch, and roll in `labels.txt`), then run on video. The checkpoint used in the demo is MobileNetV2. Experiments ran on a GTX 1650 Ti with PyTorch 2.5.1+cu121.
 
-The interactive comparison of every run is in [`index.html`](index.html).
+The interactive comparison of every run is in [`DeepLearning-smile-project-01/`](https://sadrabarani.github.io/DeepLearning-smile-project-01/).
 
 ## Demo
 
