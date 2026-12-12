@@ -1,0 +1,11 @@
+{
+  "name": "mobilenet",
+  "arch": "mobilenet",
+  "crop": "square",
+  "img_size": 224,
+  "seed": 17,
+  "best_epoch": 12,
+  "val_loss": 0.1454435543715954,
+  "val_acc": 0.9516666666666667,
+  "val_f1": 0.9547581903276132
+}

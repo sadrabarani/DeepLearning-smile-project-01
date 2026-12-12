@@ -1,0 +1,7 @@
+{
+  "split": "processed.npz after face crop, stratified 70/15/15, seed 42",
+  "threshold": 0.5,
+  "n_test": 600,
+  "cnn": {"accuracy": 0.9383, "f1_smile": 0.9414, "f1_no_smile": 0.9350},
+  "mobilenet_v2": {"accuracy": 0.7967, "f1_smile": 0.8216, "f1_no_smile": 0.7636}
+}

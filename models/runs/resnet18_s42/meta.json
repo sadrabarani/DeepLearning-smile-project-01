@@ -1,0 +1,11 @@
+{
+  "name": "resnet18",
+  "arch": "resnet18",
+  "crop": "square",
+  "img_size": 224,
+  "seed": 42,
+  "best_epoch": 7,
+  "val_loss": 0.21115666846434275,
+  "val_acc": 0.9266666666666666,
+  "val_f1": 0.9310344827586208
+}

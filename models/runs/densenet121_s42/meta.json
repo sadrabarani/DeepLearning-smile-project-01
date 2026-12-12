@@ -1,0 +1,11 @@
+{
+  "name": "densenet121",
+  "arch": "densenet121",
+  "crop": "square",
+  "img_size": 224,
+  "seed": 42,
+  "best_epoch": 13,
+  "val_loss": 0.1683774815003077,
+  "val_acc": 0.9466666666666667,
+  "val_f1": 0.9510703363914373
+}

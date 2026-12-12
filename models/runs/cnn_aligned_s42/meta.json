@@ -1,0 +1,11 @@
+{
+  "name": "cnn_aligned",
+  "arch": "cnn",
+  "crop": "aligned",
+  "img_size": 96,
+  "seed": 42,
+  "best_epoch": 28,
+  "val_loss": 0.20840187241633734,
+  "val_acc": 0.925,
+  "val_f1": 0.928
+}

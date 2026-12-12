@@ -1,0 +1,9 @@
+{
+  "run": "models/runs/mobilenet_s42",
+  "arch": "mobilenet",
+  "name": "mobilenet",
+  "crop": "square",
+  "img_size": 224,
+  "threshold": 0.4,
+  "seed": 42
+}

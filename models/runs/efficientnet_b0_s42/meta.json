@@ -1,0 +1,11 @@
+{
+  "name": "efficientnet_b0",
+  "arch": "efficientnet_b0",
+  "crop": "square",
+  "img_size": 224,
+  "seed": 42,
+  "best_epoch": 19,
+  "val_loss": 0.20448284675677617,
+  "val_acc": 0.9183333333333333,
+  "val_f1": 0.9249617151607963
+}

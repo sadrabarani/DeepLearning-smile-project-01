@@ -1,0 +1,11 @@
+{
+  "name": "cnn_square",
+  "arch": "cnn",
+  "crop": "square",
+  "img_size": 96,
+  "seed": 42,
+  "best_epoch": 26,
+  "val_loss": 0.21247842212518056,
+  "val_acc": 0.935,
+  "val_f1": 0.9381933438985738
+}

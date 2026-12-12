@@ -1,0 +1,36 @@
+# Virtual environment and Python caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# GENKI-4K and generated crops (download the dataset, then run prepare_data.py)
+data/GENKI-4K/
+data/aligned/
+data/square/
+data/processed.npz
+
+# Pretrained detectors and ImageNet / trained checkpoints
+# GitHub rejects files over 100 MB and warns above 50 MB.
+*.pt
+*.pth
+*.onnx
+*.caffemodel
+*.pb
+
+# Local videos and packed copies of output/
+*.mp4
+*.zip
+*.7z
